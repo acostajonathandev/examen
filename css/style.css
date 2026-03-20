@@ -1,0 +1,51 @@
+* {
+    margin: 0;
+    padding: 0%;
+    align-self: center;
+    text-align: center;
+}
+
+body {
+    background: url(../imagenes/cafeteria.avif);
+    background-size: 100%;
+}
+
+.card-header {
+    color: rgb(0, 0, 0);
+    margin: 100px;
+    border-radius: 50px;
+    flex: 40px;
+
+}
+
+.card-body{
+    align-self: center;
+    text-align: center;
+    border-radius: 12px;
+    padding-block: 12px;
+    block-size: 20px;
+}
+
+.card-footer {
+    align-items: center;
+    text-align: center;
+}
+
+.bton {
+    border-radius: 12px;
+    padding: 10px;
+    background-color: rgba(255, 0, 0, 0.493);
+    bottom: 10px;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 30px;
+
+}
+
+.btn {
+    background-color: rgba(136, 124, 124, 0.493);
+    bottom: 10px;
+    border-radius: 12px;
+    padding: 10px;
+    margin: 30px;
+}
